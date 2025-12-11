@@ -1,0 +1,16 @@
+   82  sudo xcodebuild -license
+   83  git clone git://g.csail.mit.edu/xv6-labs-2023\n
+   84  cd xv6-labs-2023\n
+   85  pwd
+   86  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"\n
+   87  brew install qemu\n
+   88  brew tap riscv-software-src/riscv\nbrew install riscv-tools\n
+   89  cd ~/xv6-labs-2023\nmake qemu\n
+   90  nano Makefile\n
+   91  make clean\nmake qemu\n
+   92  nano user/usertests.c\n
+   93  make clean\nmake qemu\n
+   94  cd ~/xv6-labs-2023\n
+   95  nano user/sleep.c\n
+   96  nano Makefile\n
+   97  make clean\nmake qemu\n
